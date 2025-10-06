@@ -53,9 +53,9 @@ const myLocations = [
 ];
 
 // Add markers to the map with a popup
-myLocations.forEach((location) => {
+myLocations.forEach(location => {
   Leaflet.marker(location.location, { icon: markerIcon })
-    .bindPopup(location.description)
+    .bindPopup(`<b>${location.name}</b><br>${location.description}`)
     .addTo(map);
 });
 
