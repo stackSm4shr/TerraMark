@@ -1,0 +1,16 @@
+{
+  "name": "my-parcel-app",
+  "source": "index.html",
+  "scripts": {
+    "dev": "parcel",
+    "build": "parcel build"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.14",
+    "parcel": "^2.16.0",
+    "tailwindcss": "^4.1.14"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  }
+}
